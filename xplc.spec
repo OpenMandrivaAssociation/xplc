@@ -69,9 +69,9 @@ XPLC.
 
 %prep
 %setup -q
-%patch0 -p1 -b .devel
-%patch1 -p1 -b .uuid
-%patch2 -p0 -b .needed
+%patch 0 -p1 -b .devel
+%patch 1 -p1 -b .uuid
+%patch 2 -p0 -b .needed
 
 %build
 %configure2_5x
